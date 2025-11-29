@@ -1,0 +1,28 @@
+# -------------------------
+# Python virtual environment
+# -------------------------
+venv/
+**/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Environment files (DO NOT COMMIT SECRETS)
+# -------------------------
+.env
+.env.*
+*.env
+
+# -------------------------
+# VSCode config
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# OS / Misc
+# -------------------------
+.DS_Store
+Thumbs.db
